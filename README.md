@@ -30,6 +30,7 @@ Verified machine learning implementations completed on [TensorTonic](https://www
 | Tiny U-Net Forward Pass | Assemble a time-conditioned U-Net from scratch with residual blocks, downsampling, upsampling and skip connections. | https://www.tensortonic.com/problems/diffusion-l03-tiny-unet-forward |
 | Toy DDPM Sampler | Capstone: run a full DDPM reverse loop with a tiny time-conditioned MLP, predicted-x0 clipping and the posterior mean and variance. | https://www.tensortonic.com/problems/diffusion-l07-toy-ddpm-sampler |
 | Toy Diffusion Training Step | Run one full DDPM training step on 2-D toy data: noising, a tiny time-conditioned MLP, the noise loss, global-norm clipping and SGD. | https://www.tensortonic.com/problems/diffusion-l07-toy-diffusion-training-step |
+| Expected Value (Discrete Distribution) | Compute the expected value of a discrete distribution from matched outcomes and normalized probabilities. | https://www.tensortonic.com/problems/expected-value-discrete |
 | Gaussian Naive Bayes | Fit Gaussian Naive Bayes class statistics and predict labels from priors and feature likelihoods. | https://www.tensortonic.com/problems/gaussian-naive-bayes |
 | Impute Missing Values (mean/median) | Impute missing numeric values column-wise with either the mean or median while leaving observed values unchanged. | https://www.tensortonic.com/problems/impute-missing |
 | Implement InfoNCE Loss | Compute InfoNCE contrastive loss from query and key embeddings using temperature-scaled similarities. | https://www.tensortonic.com/problems/info-nce-loss |
