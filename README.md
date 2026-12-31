@@ -81,6 +81,7 @@ Verified machine learning implementations completed on [TensorTonic](https://www
 | [Vector Sum Reduction](https://www.tensortonic.com/problems/triton-sum?utm_source=github&utm_medium=community&utm_campaign=solutions) | Implement tiled vector sum reduction in Triton with register partials, atomic accumulation, and masked tail lanes. |
 | [Vectorized Vector Add](https://www.tensortonic.com/problems/triton-vectorized-load?utm_source=github&utm_medium=community&utm_campaign=solutions) | Practice vectorized loads in Triton by adding contiguous groups of four float32 values and handling an incomplete final tile safely. |
 | [Xavier Initialization](https://www.tensortonic.com/problems/xavier-initialization?utm_source=github&utm_medium=community&utm_campaign=solutions) | Scale raw weights into the Xavier uniform range using a bound derived from fan-in and fan-out. |
+| [Implement z-Score Standardization](https://www.tensortonic.com/problems/zscore-standardization?utm_source=github&utm_medium=community&utm_campaign=solutions) | Standardize NumPy features to zero mean and unit variance with explicit handling for constant columns. |
 
 View my verified ML profile: [TensorTonic profile](https://www.tensortonic.com/profile/adinax031?utm_source=github&utm_medium=community&utm_campaign=solutions)
 <!-- tensortonic:end -->
